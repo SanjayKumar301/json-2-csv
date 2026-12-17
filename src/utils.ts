@@ -165,7 +165,7 @@ export function unwind<T>(array: T[], field: string) {
  * Checks whether value can be converted to a number
  */
 export function isNumber(value: unknown) {
-    return !isNaN(Number(value));
+    return !Number.isNaN(Number(value));
 }
 
 /*
